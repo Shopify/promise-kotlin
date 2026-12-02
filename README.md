@@ -2,6 +2,8 @@
 [![Build Status](https://travis-ci.org/Shopify/promise-kotlin.svg?branch=master)](https://travis-ci.org/Shopify/promise-kotlin)
 [![GitHub release](https://img.shields.io/github/release/Shopify/promise-kotlin.svg)](https://github.com/Shopify/promise-kotlin/releases)
 
+> [!WARNING]
+> [Deprecated]: This repository is no longer maintained. It has been archived and receives no updates or security fixes.
 
 # Promise.kt
 
